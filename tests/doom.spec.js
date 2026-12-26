@@ -16,7 +16,7 @@ import { test } from '@playwright/test';
     await page.screenshot({path: 'screenshot/amazonTitle.png'})
 
     const amazonTitle = await page.title();
-    console.log(amazonTitle);
+    
 
 
     await page.goBack();
