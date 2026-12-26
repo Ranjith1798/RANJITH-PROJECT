@@ -2,7 +2,7 @@ import { test } from '@playwright/test';
 
   test( 'learning', async ({ page})=> {
     await page.goto('https://www.redbus.in/');
-    await page.screenshot({ path: 'screenshot/redbus.png'})
+    await page.screenshot({ path: '/redbus.png'})
     await page.waitForTimeout(3000);
     const pageUrl = await page.url();
     console.log(pageUrl);
