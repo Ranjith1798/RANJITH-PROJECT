@@ -2,6 +2,7 @@ import { test } from '@playwright/test';
 
   test( 'learning', async ({ page})=> {
     await page.goto('https://www.redbus.in/');
+    //Ranjith kumar
     await page.screenshot({ path: '/redbus.png'})
     await page.waitForTimeout(3000);
     const pageUrl = await page.url();
