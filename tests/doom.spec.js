@@ -14,7 +14,7 @@ import { test } from '@playwright/test';
 
     await page.goto('https://www.amazon.in/');
     await page.waitForTimeout(3000);
-    await page.screenshot({path: 'screenshot/amazonTitle.png'})
+    await page.screenshot({path: 'screenshot/'}) 
 
     const amazonTitle = await page.title();
     
