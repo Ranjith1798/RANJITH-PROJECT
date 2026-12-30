@@ -2,8 +2,8 @@ import { test } from '@playwright/test';
 
   test( 'learning', async ({ page})=> {
     await page.goto('https://www.redbus.in/');
-    //Ranjith kumar
-    await page.screenshot({ path: '/redbus.png'})
+    
+    
     await page.waitForTimeout(3000);
     const pageUrl = await page.url();
     console.log(pageUrl);
@@ -14,7 +14,7 @@ import { test } from '@playwright/test';
 
     await page.goto('https://www.amazon.in/');
     await page.waitForTimeout(3000);
-    await page.screenshot({path: 'screenshot/'}) 
+     
 
     const amazonTitle = await page.title();
     
