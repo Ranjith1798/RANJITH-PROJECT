@@ -25,6 +25,6 @@ import { test } from '@playwright/test';
 
 
 
-    console.log('change  the poll scm')
+    console.log('change  the poll scm...')
   }
 )
